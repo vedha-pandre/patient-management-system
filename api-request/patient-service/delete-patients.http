@@ -1,0 +1,4 @@
+### Delete a patient
+DELETE http://localhost:4000/patients/ccbef1c9-d0a8-45ae-9cc3-3ff208922697
+
+###
